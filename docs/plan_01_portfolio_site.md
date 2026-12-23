@@ -94,4 +94,4 @@ Not used: GradeHack's module grades. The universities, years and modules differ 
 - [x] Data, design system, marbling
 - [x] Pages
 - [x] Tests and browser check (Chrome, desktop and phone sizes)
-- [ ] Live, sitemap submitted
+- [x] Live on 23 December 2026, sitemap submitted
