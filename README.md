@@ -1,92 +1,35 @@
-# MaxedLabs Website
+# maxedlabs.com
 
-A modern, avant-garde website for MaxedLabs, an AI-powered digital agency that maximizes business sales through cutting-edge digital solutions.
+The home of Maxed Labs: our software brands, and research drawn from their data. The thinking behind it is in [docs/plan_01_portfolio_site.md](docs/plan_01_portfolio_site.md).
 
-## Features
+## Running it
 
-- Modern, asymmetrical layouts with dynamic animations
-- Premium, non-template aesthetic design
-- Responsive across all device sizes
-- High performance with optimized images and animations
-- SEO-friendly markup and structure
-- Dynamic sitemap generation
+Needs Node 22.18 or later.
 
-## Technologies Used
-
-- Next.js 14 (React framework)
-- TypeScript
-- Tailwind CSS for styling
-- Framer Motion for animations
-- Headless UI for accessible UI components
-- React Icons for iconography
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v18 or newer recommended)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/yourusername/maxedlabs.git
-cd maxedlabs
-```
-
-2. Install dependencies:
 ```bash
 npm install
-# or
-yarn install
-```
-
-3. Start the development server:
-```bash
 npm run dev
-# or
-yarn dev
 ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser to see the website.
+| Command | What it does |
+|---|---|
+| `npm test` | Checks the brand list, research figures, marbling and removed pages |
+| `npm run typecheck`, `npm run lint` | Types and style |
+| `npm run check:brands` | Visits every brand's site and reports any that are down |
+| `npm run images` | Reprints the marbled covers |
 
-## Project Structure
+## Changing things
 
-- `/src/app` - Next.js app router pages and layouts
-- `/src/components` - React components organized by feature/functionality
-- `/src/components/layout` - Layout components like headers and footers
-- `/src/components/ui` - Reusable UI components
-- `/public/media` - Static assets (images, icons, etc.)
+**Add or edit a brand:** `src/data/brands.ts`. Everything else follows from it. Tiers 1 to 3 need a `story`, plus an icon and a 1440 × 960 screenshot run through `npm run images -- <icons folder> <screenshots folder>`, with files named after the domain. Set `paused: true` to take a brand down for a while.
 
-## Deployment
+**Add a report:** copy a file in `src/content/research`, list it in `index.ts` and give it colours in `covers.ts`, then run `npm run images`. Numbers in the text should come from `src/data/research`, never typed in by hand.
 
-This site is hosted on Helm7, which builds the `helm7` branch of this repository with `npm run build` and serves it with `npm start` (the port comes from `$PORT`). `www.maxedlabs.com` redirects to `maxedlabs.com`, which is the canonical address.
+**Refresh the figures:** `python3 scripts/build_research.py ~/Documents/Beech/Development` rebuilds them from the brands' source files. AI prices are the exception: check each one on the vendor's page and edit the list in the script.
 
-```bash
-npm run build
-npm start
-```
+**Add news:** `src/content/news/index.tsx`. Only when something has happened.
 
-Checks: `npm run typecheck` and `npm test`.
+## Hosting
 
-## Adding/Modifying Content
+Helm7 builds and serves the site from `main`. Every page is prerendered. `maxedlabs.com` is the canonical address and `www` redirects to it. Old agency pages return 410 (`src/lib/gone.ts`).
 
-To add or modify content:
-
-1. For adding new pages, create files in the appropriate directories under `/src/app`
-2. Update the `siteLinks` array in `/src/app/layout.tsx` to include new pages in navigation and sitemap
-3. Images should be placed in the `/public/media` directory
-
-## About MaxedLabs
-
-MaxedLabs is a digital agency that maximizes business sales through:
-- Website development
-- App development
-- Digital marketing
-
-All services are powered by Athenic AI, which provides autonomous updates and content creation.
-
-## License
-
-Copyright © MaxedLabs, all rights reserved. 
+Copyright Maxed Labs Ltd.

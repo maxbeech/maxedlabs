@@ -1,0 +1,296 @@
+destination,fy2026_average_usd,fy2027_average_usd,change_usd,change_pct
+"Aberdeen, MD",113,117,4.0,3.5
+"Albany, NY",117,133,16.0,13.7
+"Albuquerque, NM",144,181,37.0,25.7
+"Alexandria, LA",112,118,6.0,5.4
+"Andover, MA",137,137,0.0,0.0
+"Ann Arbor, MI",134,140,6.2,4.7
+"Annapolis, MD",143,150,6.5,4.5
+"Antioch, CA",147,147,0.0,0.0
+"Arlington, TX",181,192,11.0,6.1
+"Asheville, NC",125,130,4.8,3.8
+"Aspen, CO",274,277,3.3,1.2
+"Athens, GA",136,154,18.0,13.2
+"Atlanta, GA",186,193,7.0,3.8
+"Atlantic Beach, NC",141,144,3.0,2.1
+"Augusta, GA",122,128,5.5,4.5
+"Austin, TX",176,184,7.5,4.2
+"Bakersfield, CA",132,164,32.0,24.2
+"Baltimore City, MD",150,166,16.0,10.7
+"Bar Harbor, ME",194,203,9.7,5.0
+"Barstow, CA",124,129,5.0,4.0
+"Beaverton, OR",132,138,6.0,4.5
+"Bend, OR",142,146,4.4,3.1
+"Big Sky, MT",221,221,0.7,0.3
+"Big Spring, TX",114,133,19.0,16.7
+"Binghamton, NY",117,127,10.0,8.5
+"Birmingham, AL",126,135,9.0,7.1
+"Blacksburg, VA",122,126,4.0,3.3
+"Bloomington, IN",120,132,12.3,10.3
+"Boca Raton, FL",184,200,16.6,9.0
+"Boise, ID",177,186,9.4,5.3
+"Bolingbrook, IL",114,119,5.0,4.4
+"Boone, KY",116,119,3.0,2.6
+"Boston, MA",273,284,11.0,4.0
+"Boulder, CO",149,149,0.0,0.0
+"Bradenton, FL",160,167,7.0,4.4
+"Brentwood, TN",130,135,5.0,3.8
+"Bridgeport, CT",146,156,10.0,6.8
+"Bucks, PA",119,121,2.0,1.7
+"Buffalo, NY",128,144,15.8,12.4
+Burlington,161,170,8.5,5.3
+Burlington,165,170,4.5,2.7
+"Cambridge, MD",155,159,3.8,2.4
+"Carlsbad, NM",155,164,9.0,5.8
+"Centreville, MD",138,146,8.0,5.8
+"Chapel Hill, NC",140,153,13.0,9.3
+"Charles Town, WV",122,128,6.0,4.9
+Charleston,115,117,2.0,1.7
+Charleston,246,246,0.0,0.0
+"Charlotte, NC",131,143,12.0,9.2
+"Charlottesville, VA",136,142,6.0,4.4
+"Chattanooga, TN",117,120,3.0,2.6
+"Cherry Hill, NJ",112,115,3.0,2.7
+"Chester, PA",127,129,2.0,1.6
+"Chicago, IL",195,202,7.1,3.6
+"Cincinnati, OH",163,170,7.0,4.3
+"Clackamas, OR",136,137,1.0,0.7
+"Cleveland, OH",159,167,8.0,5.0
+"Cocoa Beach, FL",173,174,0.7,0.4
+"Cody, WY",148,156,8.3,5.6
+"Coeur d'Alene, ID",161,168,7.0,4.4
+"Colorado Springs, CO",134,140,5.8,4.3
+Columbia,113,116,3.0,2.7
+Columbia,115,115,0.0,0.0
+"Columbus, OH",131,138,7.0,5.3
+"Concord, NH",124,127,3.0,2.4
+"Conway, NH",138,146,8.2,6.0
+"Cortez, CO",122,126,5.0,4.1
+"Crested Butte, CO",154,160,6.4,4.2
+Dallas,175,184,8.8,5.0
+Dallas,115,117,2.0,1.7
+"Dayton, OH",115,120,5.0,4.3
+"Daytona Beach, FL",135,140,5.3,3.9
+"Deadwood, SD",125,131,6.3,5.1
+"Death Valley, CA",142,154,12.0,8.5
+"Denver, CO",194,203,9.1,4.7
+"Des Moines, IA",121,122,1.0,0.8
+"Detroit, MI",152,160,8.0,5.3
+District of Columbia,234,246,12.2,5.2
+"Douglas, CO",119,120,0.8,0.6
+"Duluth, MN",184,184,0.0,0.0
+"Durango, CO",142,145,2.7,1.9
+Durham,130,134,4.8,3.7
+Durham,121,124,3.0,2.5
+"East St. Louis, IL",150,156,6.0,4.0
+"Eatontown, NJ",146,148,2.0,1.4
+"Edison, NJ",122,123,1.0,0.8
+"Eugene, OR",147,155,8.3,5.7
+"Eureka, CA",137,143,6.0,4.4
+"Everett, WA",120,127,7.0,5.8
+"Falmouth, MA",160,165,4.8,3.0
+"Fayetteville, NC",124,129,5.0,4.0
+"Flemington, NJ",124,128,4.0,3.2
+"Floral Park, NY",164,172,8.0,4.9
+"Fort Collins, CO",118,129,11.8,10.0
+"Fort Lauderdale, FL",177,185,7.6,4.3
+"Fort Myers, FL",158,165,6.8,4.3
+"Fort Walton Beach, FL",167,174,6.6,3.9
+"Fresno, CA",129,136,7.0,5.4
+"Galveston, TX",117,122,5.5,4.7
+"Gettysburg, PA",117,120,3.0,2.6
+"Glens Falls, NY",128,133,4.8,3.8
+"Grand Canyon, AZ",133,139,6.3,4.8
+"Grand Lake, CO",150,158,7.5,5.0
+"Grand Rapids, MI",119,120,1.0,0.8
+"Greensboro, NC",119,124,4.8,4.1
+"Gulf Breeze, FL",148,152,4.2,2.8
+"Gulf Shores, AL",155,165,10.2,6.6
+"Hamilton, OH",124,131,7.0,5.6
+"Harrisburg, PA",124,129,5.0,4.0
+"Hartford, CT",138,146,8.0,5.8
+"Helena, MT",132,140,8.0,6.1
+"Hershey, PA",158,165,7.2,4.6
+"Hilton Head, SC",168,174,6.0,3.6
+"Holland, MI",130,131,1.7,1.3
+Hot Springs,127,129,2.0,1.6
+Hot Springs,114,115,1.0,0.9
+"Houston, TX",128,133,5.0,3.9
+"Huntsville, AL",139,146,7.3,5.3
+"Hyannis, MA",144,146,1.8,1.3
+"Incline Village, NV",146,163,17.1,11.7
+"Indianapolis, IN",133,140,7.0,5.3
+"Ithaca, NY",144,145,1.0,0.7
+"Jackson, WY",281,290,9.0,3.2
+"Jamestown, RI",186,195,9.8,5.3
+"Jekyll Island, GA",193,198,5.2,2.7
+"Kalispell, MT",151,156,4.5,3.0
+Kansas City,135,139,4.0,3.0
+Kansas City,135,139,4.0,3.0
+"Kayenta, AZ",145,147,2.0,1.4
+"Kennebunk, ME",138,156,17.2,12.4
+"Kenton, KY",163,170,7.0,4.3
+"Key West, FL",322,335,12.2,3.8
+"Kill Devil Hills, NC",173,176,3.3,1.9
+"Kingston, NY",139,141,2.0,1.4
+"Knoxville, TN",119,129,10.0,8.4
+"Laconia, NH",158,164,6.7,4.2
+"Lafayette, IN",126,132,5.7,4.5
+"Lake Placid, NY",170,171,0.7,0.4
+"Lancaster, PA",123,125,2.0,1.6
+"Las Vegas, NV",134,142,8.0,6.0
+"Lebanon, NH",157,165,8.4,5.4
+"Lewes, DE",148,148,0.2,0.2
+"Lexington, KY",118,125,7.0,5.9
+"Lincoln City, OR",128,136,7.7,6.0
+"Los Angeles, CA",191,199,8.0,4.2
+"Loudoun, VA",115,121,6.0,5.2
+"Louisville, KY",142,164,21.7,15.2
+"Lynchburg, VA",114,124,9.8,8.6
+"Mackinac Island, MI",132,138,5.3,4.0
+"Madison, WI",124,128,3.6,2.9
+"Malvern, PA",118,132,14.0,11.9
+"Mammoth Lakes, CA",158,167,9.0,5.7
+Manchester,181,188,7.3,4.1
+Manchester,130,136,6.0,4.6
+"Marietta, GA",126,131,5.0,4.0
+"Martha's Vineyard, MA",285,290,5.7,2.0
+"Memphis, TN",129,135,6.0,4.7
+"Miami, FL",176,185,8.5,4.8
+Midland,120,138,18.0,15.0
+Midland,128,136,7.5,5.8
+"Mill Valley, CA",160,169,8.7,5.4
+"Milwaukee, WI",140,144,4.0,2.9
+"Minneapolis, MN",148,153,5.0,3.4
+"Missoula, MT",152,156,4.7,3.1
+"Moab, UT",172,173,1.2,0.7
+"Mobile, AL",114,126,12.0,10.5
+"Monterey, CA",209,218,8.6,4.1
+"Montgomery, PA",126,129,3.0,2.4
+"Montpelier, VT",182,189,7.0,3.8
+"Montrose, CO",156,164,7.8,5.0
+"Muskegon, MI",120,124,4.2,3.5
+"Myrtle Beach, SC",132,147,15.8,12.0
+"Nantucket, MA",274,276,2.7,1.0
+"Napa, CA",234,242,8.3,3.6
+"Naples, FL",217,225,8.2,3.8
+"Nashville, TN",222,230,7.8,3.5
+"New Haven, CT",130,132,2.0,1.5
+"New London, CT",124,149,25.0,20.2
+"New Orleans, LA",158,165,6.3,4.0
+"New York City, NY",277,291,14.2,5.1
+"Newark, NJ",156,168,11.7,7.5
+"Niagara Falls, NY",118,122,3.8,3.2
+"Northampton, MA",157,157,0.0,0.0
+"Nyack, NY",129,134,5.0,3.9
+"Oakbrook Terrace, IL",115,123,8.0,7.0
+"Oakhurst, CA",135,137,2.0,1.5
+"Oakland, CA",145,152,7.0,4.8
+"Ocean City, MD",160,163,2.8,1.7
+"Ocean Shores, WA",114,139,25.5,22.4
+"Oklahoma City, OK",116,121,5.0,4.3
+"Olympia, WA",149,156,6.5,4.4
+"Omaha, NE",122,128,6.0,4.9
+"Orlando, FL",147,153,6.0,4.1
+"Oxford, MS",127,146,19.0,15.0
+"Palm Springs, CA",167,169,1.5,0.9
+"Panama City, FL",133,137,3.6,2.7
+"Park City, UT",308,318,9.3,3.0
+"Parsippany, NJ",143,148,5.0,3.5
+"Pecos, TX",121,125,4.0,3.3
+"Pensacola, FL",139,144,5.0,3.6
+"Petoskey, MI",151,159,7.9,5.2
+"Philadelphia, PA",184,194,9.2,5.0
+"Phoenix, AZ",160,166,6.5,4.1
+"Pittsburgh, PA",138,144,6.0,4.3
+"Pittsfield, MA",143,150,6.7,4.7
+"Plano, TX",123,133,10.0,8.1
+"Plymouth, MA",126,127,1.0,0.8
+"Point Arena, CA",129,134,5.0,3.9
+"Pontiac, MI",116,120,4.0,3.4
+"Port Angeles, WA",153,171,18.0,11.7
+Portland,152,159,7.0,4.6
+Portland,155,161,6.0,3.9
+"Portsmouth, NH",146,153,6.2,4.3
+"Poughkeepsie, NY",115,124,9.0,7.8
+"Princeton, NJ",138,151,13.0,9.4
+"Providence, RI",154,161,7.0,4.5
+"Provo, UT",117,130,13.0,11.1
+"Punta Gorda, FL",135,140,4.2,3.1
+"Quincy, MA",157,168,11.0,7.0
+"Raleigh, NC",131,142,11.0,8.4
+"Rapid City, SD",122,128,6.0,4.9
+"Reading, PA",117,122,5.0,4.3
+"Richland, WA",130,136,6.0,4.6
+"Richmond, VA",157,161,4.0,2.5
+"Riverhead, NY",155,163,8.0,5.2
+"Roanoke, VA",119,125,6.0,5.0
+Rochester,127,139,12.0,9.4
+Rochester,132,136,4.0,3.0
+"Sacramento, CA",150,156,6.0,4.0
+"Salt Lake City, UT",142,152,10.0,7.0
+"San Antonio, TX",141,149,8.0,5.7
+"San Diego, CA",205,215,9.5,4.6
+"San Francisco, CA",263,271,7.6,2.9
+"San Luis Obispo, CA",170,177,7.5,4.4
+"San Mateo, CA",183,200,16.8,9.2
+"Sandusky, OH",137,137,0.0,0.0
+"Santa Barbara, CA",214,224,10.0,4.7
+"Santa Cruz, CA",148,157,8.8,5.9
+"Santa Fe, NM",155,163,7.5,4.8
+"Santa Monica, CA",273,283,10.0,3.7
+"Santa Rosa, CA",157,163,6.0,3.8
+"Sarasota, FL",154,154,0.3,0.2
+"Saratoga Springs, NY",141,151,10.0,7.1
+"Savannah, GA",152,158,6.7,4.4
+"Seaside, OR",157,160,3.5,2.2
+"Seattle, WA",208,216,7.9,3.8
+"Sebring, FL",142,163,21.2,15.0
+"Sedona, AZ",205,212,7.0,3.4
+"Silverthorne, CO",202,208,6.0,3.0
+"Somerset, NJ",138,147,9.0,6.5
+"South Haven, MI",118,122,3.8,3.2
+"South Lake Tahoe, CA",184,214,30.2,16.4
+"South Padre Island, TX",127,133,6.2,4.9
+"Southaven, MS",126,132,6.0,4.8
+"Spokane, WA",126,126,0.0,0.0
+Springfield,128,131,3.0,2.3
+Springfield,139,141,2.0,1.4
+"St. Augustine, FL",157,164,6.7,4.2
+"St. Louis, MO",150,156,6.0,4.0
+"Starkville, MS",125,133,8.0,6.4
+"State College, PA",124,132,8.0,6.5
+"Steamboat Springs, CO",198,206,7.7,3.9
+"Stockton, CA",132,137,5.0,3.8
+"Stowe, VT",176,184,8.2,4.7
+"Stuart, FL",143,168,24.8,17.3
+"Sturgeon Bay, WI",120,124,4.2,3.6
+"Sun Valley, ID",260,264,3.8,1.5
+"Sunnyvale, CA",192,218,26.0,13.5
+"Syracuse, NY",122,136,14.0,11.5
+"Tacoma, WA",136,143,7.0,5.1
+"Tahoe City, CA",131,132,1.0,0.8
+"Tallahassee, FL",121,121,0.0,0.0
+"Tampa, FL",161,169,8.2,5.1
+"Taos, NM",128,128,0.0,0.0
+"Tarrytown, NY",161,168,7.0,4.3
+"Telluride, CO",239,246,7.0,2.9
+"Toms River, NJ",174,181,7.2,4.1
+"Traverse City, MI",151,155,4.0,2.7
+"Troy, NY",121,129,8.0,6.6
+"Truckee, CA",158,165,7.4,4.7
+"Tucson, AZ",135,168,32.5,24.1
+"Vail, CO",266,276,9.3,3.5
+"Vancouver, WA",155,161,6.0,3.9
+"Vero Beach, FL",214,214,0.0,0.0
+"Virginia Beach, VA",146,150,4.2,2.9
+"Visalia, CA",131,136,5.0,3.8
+"Wallops Island, VA",150,154,3.2,2.1
+"West Point, NY",123,129,6.0,4.9
+"West Sacramento, CA",142,148,6.0,4.2
+"White River Junction, VT",144,150,5.8,4.1
+"Williamsburg, VA",122,124,2.3,1.9
+Wilmington,135,138,3.6,2.7
+Wilmington,127,127,0.0,0.0
+"Worcester, MA",135,140,5.0,3.7
+"Yosemite National Park, CA",188,196,7.3,3.9

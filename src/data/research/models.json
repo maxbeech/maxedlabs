@@ -1,0 +1,278 @@
+{
+  "asOf": "2026-12-22",
+  "count": 14,
+  "vendors": 5,
+  "fiveTimes": 11,
+  "spread": 80,
+  "minSaving": 75.0,
+  "maxSaving": 98.0,
+  "matched": [
+    {
+      "input": 8,
+      "output": 40,
+      "models": [
+        "Claude Fable 5.2",
+        "GPT-6.3 Astra"
+      ]
+    },
+    {
+      "input": 4,
+      "output": 20,
+      "models": [
+        "Claude Opus 5.6",
+        "Gemini 4 Carbon"
+      ]
+    },
+    {
+      "input": 2,
+      "output": 10,
+      "models": [
+        "Claude Sonnet 5.6",
+        "GPT-6.2 Sol"
+      ]
+    },
+    {
+      "input": 0.1,
+      "output": 0.5,
+      "models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Sort 100,000 support emails",
+      "requests": 100000,
+      "fresh": 400,
+      "cached": 600,
+      "output": 20
+    },
+    {
+      "name": "Answer 10,000 questions from a handbook",
+      "requests": 10000,
+      "fresh": 500,
+      "cached": 20000,
+      "output": 400
+    },
+    {
+      "name": "Draft 1,000 long reports",
+      "requests": 1000,
+      "fresh": 10000,
+      "cached": 0,
+      "output": 4000
+    }
+  ],
+  "models": [
+    {
+      "vendor": "Anthropic",
+      "model": "Claude Fable 5.2",
+      "input": 8,
+      "cached": 0.2,
+      "output": 40,
+      "ratio": 5.0,
+      "cacheSaving": 97.5,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "jobs": [
+        412.0,
+        240.0,
+        240.0
+      ]
+    },
+    {
+      "vendor": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "input": 8,
+      "cached": 0.4,
+      "output": 40,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "jobs": [
+        424.0,
+        280.0,
+        240.0
+      ]
+    },
+    {
+      "vendor": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "input": 4,
+      "cached": 0.2,
+      "output": 20,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "jobs": [
+        212.0,
+        140.0,
+        120.0
+      ]
+    },
+    {
+      "vendor": "Google",
+      "model": "Gemini 4 Carbon",
+      "input": 4,
+      "cached": 0.2,
+      "output": 20,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "jobs": [
+        212.0,
+        140.0,
+        120.0
+      ]
+    },
+    {
+      "vendor": "Google",
+      "model": "Gemini 4 Neon",
+      "input": 3,
+      "cached": 0.15,
+      "output": 15,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "jobs": [
+        159.0,
+        105.0,
+        90.0
+      ]
+    },
+    {
+      "vendor": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "input": 2,
+      "cached": 0.1,
+      "output": 10,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "jobs": [
+        106.0,
+        70.0,
+        60.0
+      ]
+    },
+    {
+      "vendor": "OpenAI",
+      "model": "GPT-6.2 Sol",
+      "input": 2,
+      "cached": 0.1,
+      "output": 10,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "jobs": [
+        106.0,
+        70.0,
+        60.0
+      ]
+    },
+    {
+      "vendor": "Google",
+      "model": "Gemini 4 Hydrogen",
+      "input": 1.5,
+      "cached": 0.075,
+      "output": 7.5,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "jobs": [
+        79.5,
+        52.5,
+        45.0
+      ]
+    },
+    {
+      "vendor": "xAI",
+      "model": "Grok 4.7",
+      "input": 2,
+      "cached": 0.5,
+      "output": 6,
+      "ratio": 3.0,
+      "cacheSaving": 75.0,
+      "source": "https://docs.x.ai/docs/models",
+      "jobs": [
+        122.0,
+        134.0,
+        44.0
+      ]
+    },
+    {
+      "vendor": "OpenAI",
+      "model": "GPT-6.1 Terra",
+      "input": 1,
+      "cached": 0.05,
+      "output": 5,
+      "ratio": 5.0,
+      "cacheSaving": 95.0,
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "jobs": [
+        53.0,
+        35.0,
+        30.0
+      ]
+    },
+    {
+      "vendor": "DeepSeek",
+      "model": "DeepSeek V4 Pro",
+      "input": 1.32,
+      "cached": 0.044,
+      "output": 3.96,
+      "ratio": 3.0,
+      "cacheSaving": 96.7,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "jobs": [
+        63.36,
+        31.24,
+        29.04
+      ]
+    },
+    {
+      "vendor": "DeepSeek",
+      "model": "DeepSeek Flash",
+      "input": 0.3,
+      "cached": 0.006,
+      "output": 1.2,
+      "ratio": 4.0,
+      "cacheSaving": 98.0,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "jobs": [
+        14.76,
+        7.5,
+        7.8
+      ]
+    },
+    {
+      "vendor": "Anthropic",
+      "model": "Claude Haiku 5.5",
+      "input": 0.1,
+      "cached": 0.01,
+      "output": 0.5,
+      "ratio": 5.0,
+      "cacheSaving": 90.0,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "jobs": [
+        5.6,
+        4.5,
+        3.0
+      ]
+    },
+    {
+      "vendor": "OpenAI",
+      "model": "GPT-6 Luna",
+      "input": 0.1,
+      "cached": 0.01,
+      "output": 0.5,
+      "ratio": 5.0,
+      "cacheSaving": 90.0,
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "jobs": [
+        5.6,
+        4.5,
+        3.0
+      ]
+    }
+  ]
+}

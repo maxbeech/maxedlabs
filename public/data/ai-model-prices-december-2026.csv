@@ -1,0 +1,15 @@
+vendor,model,input_usd_per_million,cached_input_usd_per_million,output_usd_per_million,source
+Anthropic,Claude Fable 5.2,8,0.2,40,https://platform.claude.com/docs/en/about-claude/pricing
+OpenAI,GPT-6.3 Astra,8,0.4,40,https://developers.openai.com/api/docs/pricing
+Anthropic,Claude Opus 5.6,4,0.2,20,https://platform.claude.com/docs/en/about-claude/pricing
+Google,Gemini 4 Carbon,4,0.2,20,https://ai.google.dev/gemini-api/docs/pricing
+Google,Gemini 4 Neon,3,0.15,15,https://ai.google.dev/gemini-api/docs/pricing
+Anthropic,Claude Sonnet 5.6,2,0.1,10,https://platform.claude.com/docs/en/about-claude/pricing
+OpenAI,GPT-6.2 Sol,2,0.1,10,https://developers.openai.com/api/docs/pricing
+Google,Gemini 4 Hydrogen,1.5,0.075,7.5,https://ai.google.dev/gemini-api/docs/pricing
+xAI,Grok 4.7,2,0.5,6,https://docs.x.ai/docs/models
+OpenAI,GPT-6.1 Terra,1,0.05,5,https://developers.openai.com/api/docs/pricing
+DeepSeek,DeepSeek V4 Pro,1.32,0.044,3.96,https://api-docs.deepseek.com/quick_start/pricing
+DeepSeek,DeepSeek Flash,0.3,0.006,1.2,https://api-docs.deepseek.com/quick_start/pricing
+Anthropic,Claude Haiku 5.5,0.1,0.01,0.5,https://platform.claude.com/docs/en/about-claude/pricing
+OpenAI,GPT-6 Luna,0.1,0.01,0.5,https://developers.openai.com/api/docs/pricing

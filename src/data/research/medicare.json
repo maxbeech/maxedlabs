@@ -1,0 +1,182 @@
+{
+  "asOf": "2026-06-30",
+  "formularies": 328,
+  "plans": 5496,
+  "drugProducts": 6128,
+  "rows": 1124586,
+  "share": 28.4,
+  "lowest": 5.0,
+  "median": 27.8,
+  "highest": 38.6,
+  "wide": 4196,
+  "always": 212,
+  "never": 1928,
+  "mixed": 2056,
+  "mixedShare": 49.0,
+  "tiers": [
+    {
+      "tier": 1,
+      "rows": 320548,
+      "share": 19.5
+    },
+    {
+      "tier": 2,
+      "rows": 247490,
+      "share": 8.4
+    },
+    {
+      "tier": 3,
+      "rows": 156201,
+      "share": 16.0
+    },
+    {
+      "tier": 4,
+      "rows": 177558,
+      "share": 26.3
+    },
+    {
+      "tier": 5,
+      "rows": 205583,
+      "share": 79.3
+    },
+    {
+      "tier": 6,
+      "rows": 17187,
+      "share": 7.2
+    }
+  ],
+  "payers": [
+    {
+      "name": "Kaiser Permanente",
+      "plans": 115,
+      "share": 5.0
+    },
+    {
+      "name": "Centene (Wellcare)",
+      "plans": 197,
+      "share": 23.4
+    },
+    {
+      "name": "Alignment Healthcare",
+      "plans": 67,
+      "share": 25.0
+    },
+    {
+      "name": "Humana",
+      "plans": 817,
+      "share": 25.9
+    },
+    {
+      "name": "Cigna",
+      "plans": 171,
+      "share": 26.8
+    },
+    {
+      "name": "Medco Containment",
+      "plans": 60,
+      "share": 27.4
+    },
+    {
+      "name": "UnitedHealthcare",
+      "plans": 731,
+      "share": 27.6
+    },
+    {
+      "name": "SCAN Health Plan",
+      "plans": 74,
+      "share": 28.6
+    },
+    {
+      "name": "Aetna (CVS Health)",
+      "plans": 658,
+      "share": 29.7
+    },
+    {
+      "name": "Elevance (Anthem)",
+      "plans": 67,
+      "share": 30.2
+    },
+    {
+      "name": "Blue Cross Blue Shield affiliates",
+      "plans": 269,
+      "share": 30.5
+    },
+    {
+      "name": "Devoted Health",
+      "plans": 415,
+      "share": 33.4
+    }
+  ],
+  "split": [
+    {
+      "brand": "Raldesy",
+      "product": "trazodone hydrochloride 10 MG/ML Oral Solution [Raldesy]",
+      "formularies": 328,
+      "requiring": 164,
+      "share": 50.0
+    },
+    {
+      "brand": "TOBI Podhaler Kit",
+      "product": "{224 (tobramycin 28 MG Inhalation Powder [Tobi]) } Pack [TOBI Podhaler Kit]",
+      "formularies": 188,
+      "requiring": 95,
+      "share": 50.5
+    },
+    {
+      "brand": "Humulin R",
+      "product": "insulin, regular, human 500 UNT/ML Injectable Solution [Humulin R]",
+      "formularies": 296,
+      "requiring": 146,
+      "share": 49.3
+    },
+    {
+      "brand": "Synarel",
+      "product": "nafarelin 0.2 MG/ACTUAT Metered Dose Nasal Spray [Synarel]",
+      "formularies": 187,
+      "requiring": 95,
+      "share": 50.8
+    },
+    {
+      "brand": "Zonisade",
+      "product": "zonisamide 20 MG/ML Oral Suspension [Zonisade]",
+      "formularies": 328,
+      "requiring": 157,
+      "share": 47.9
+    },
+    {
+      "brand": "Cobenfy",
+      "product": "trospium chloride 20 MG / xanomeline 50 MG Oral Capsule [Cobenfy]",
+      "formularies": 328,
+      "requiring": 173,
+      "share": 52.7
+    },
+    {
+      "brand": "Cobenfy 28-Day Starter Kit",
+      "product": "{52 (trospium chloride 20 MG / xanomeline 100 MG Oral Capsule [Cobenfy]) / 4 (trospium chloride 20 MG / xanomeline 50 MG Oral Capsule [Cobenfy]) } Pack [Cobenfy 28-Day Starter Kit]",
+      "formularies": 328,
+      "requiring": 173,
+      "share": 52.7
+    },
+    {
+      "brand": "Jynneos",
+      "product": "0.5 ML modified Vaccinia Ankara-Bavarian Nordic 198000000 UNT/ML Injection [Jynneos]",
+      "formularies": 328,
+      "requiring": 174,
+      "share": 53.0
+    },
+    {
+      "brand": "Versacloz",
+      "product": "clozapine 50 MG/ML Oral Suspension [Versacloz]",
+      "formularies": 328,
+      "requiring": 174,
+      "share": 53.0
+    },
+    {
+      "brand": "Briviact",
+      "product": "brivaracetam 10 MG Oral Tablet [Briviact]",
+      "formularies": 328,
+      "requiring": 153,
+      "share": 46.6
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "from": "2016-01-06",
+  "to": "2025-06-30",
+  "grants": 50747,
+  "total": 442289492,
+  "oldCount": 49541,
+  "oldMedian": 9864,
+  "oldExact": 15349,
+  "oldExactShare": 31.0,
+  "oldNearShare": 63.2,
+  "oldOver": 11,
+  "beforeCount": 3107,
+  "beforeMedian": 9750,
+  "afterCount": 1092,
+  "afterMedian": 17398,
+  "afterNearShare": 41.9,
+  "afterUnderOldCapShare": 32.2,
+  "organisations": 42444,
+  "onceShare": 85.1,
+  "oldBands": [
+    {
+      "from": 0,
+      "to": 1000,
+      "count": 450,
+      "share": 0.9
+    },
+    {
+      "from": 1000,
+      "to": 2000,
+      "count": 921,
+      "share": 1.9
+    },
+    {
+      "from": 2000,
+      "to": 3000,
+      "count": 1227,
+      "share": 2.5
+    },
+    {
+      "from": 3000,
+      "to": 4000,
+      "count": 1310,
+      "share": 2.6
+    },
+    {
+      "from": 4000,
+      "to": 5000,
+      "count": 2669,
+      "share": 5.4
+    },
+    {
+      "from": 5000,
+      "to": 6000,
+      "count": 1430,
+      "share": 2.9
+    },
+    {
+      "from": 6000,
+      "to": 7000,
+      "count": 1596,
+      "share": 3.2
+    },
+    {
+      "from": 7000,
+      "to": 8000,
+      "count": 2248,
+      "share": 4.5
+    },
+    {
+      "from": 8000,
+      "to": 9000,
+      "count": 3350,
+      "share": 6.8
+    },
+    {
+      "from": 9000,
+      "to": 10000,
+      "count": 34329,
+      "share": 69.3
+    }
+  ],
+  "newBands": [
+    {
+      "from": 0,
+      "to": 2000,
+      "count": 44,
+      "share": 4.0
+    },
+    {
+      "from": 2000,
+      "to": 4000,
+      "count": 44,
+      "share": 4.0
+    },
+    {
+      "from": 4000,
+      "to": 6000,
+      "count": 59,
+      "share": 5.4
+    },
+    {
+      "from": 6000,
+      "to": 8000,
+      "count": 68,
+      "share": 6.2
+    },
+    {
+      "from": 8000,
+      "to": 10000,
+      "count": 137,
+      "share": 12.5
+    },
+    {
+      "from": 10000,
+      "to": 12000,
+      "count": 56,
+      "share": 5.1
+    },
+    {
+      "from": 12000,
+      "to": 14000,
+      "count": 36,
+      "share": 3.3
+    },
+    {
+      "from": 14000,
+      "to": 16000,
+      "count": 64,
+      "share": 5.9
+    },
+    {
+      "from": 16000,
+      "to": 18000,
+      "count": 73,
+      "share": 6.7
+    },
+    {
+      "from": 18000,
+      "to": 20000,
+      "count": 511,
+      "share": 46.8
+    }
+  ],
+  "months": [
+    {
+      "month": 1,
+      "share": 8.7
+    },
+    {
+      "month": 2,
+      "share": 9.2
+    },
+    {
+      "month": 3,
+      "share": 10.0
+    },
+    {
+      "month": 4,
+      "share": 7.6
+    },
+    {
+      "month": 5,
+      "share": 9.5
+    },
+    {
+      "month": 6,
+      "share": 8.0
+    },
+    {
+      "month": 7,
+      "share": 8.9
+    },
+    {
+      "month": 8,
+      "share": 9.5
+    },
+    {
+      "month": 9,
+      "share": 7.6
+    },
+    {
+      "month": 10,
+      "share": 7.2
+    },
+    {
+      "month": 11,
+      "share": 7.5
+    },
+    {
+      "month": 12,
+      "share": 6.5
+    }
+  ]
+}

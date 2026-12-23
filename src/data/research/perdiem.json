@@ -1,0 +1,138 @@
+{
+  "asOf": "2026-12-11",
+  "standard": 113,
+  "standardBefore": 110,
+  "meals": 68,
+  "places": 295,
+  "up": 282,
+  "same": 13,
+  "down": 0,
+  "medianPct": 4.2,
+  "changed2026": 0,
+  "mealsChanged": 0,
+  "over300": 16,
+  "risers": [
+    {
+      "place": "Albuquerque, NM",
+      "before": 144,
+      "after": 181,
+      "change": 37.0,
+      "changePct": 25.7
+    },
+    {
+      "place": "Tucson, AZ",
+      "before": 135,
+      "after": 168,
+      "change": 32.5,
+      "changePct": 24.1
+    },
+    {
+      "place": "Bakersfield, CA",
+      "before": 132,
+      "after": 164,
+      "change": 32.0,
+      "changePct": 24.2
+    },
+    {
+      "place": "South Lake Tahoe, CA",
+      "before": 184,
+      "after": 214,
+      "change": 30.2,
+      "changePct": 16.4
+    },
+    {
+      "place": "Sunnyvale, CA",
+      "before": 192,
+      "after": 218,
+      "change": 26.0,
+      "changePct": 13.5
+    },
+    {
+      "place": "Ocean Shores, WA",
+      "before": 114,
+      "after": 139,
+      "change": 25.5,
+      "changePct": 22.4
+    },
+    {
+      "place": "New London, CT",
+      "before": 124,
+      "after": 149,
+      "change": 25.0,
+      "changePct": 20.2
+    },
+    {
+      "place": "Stuart, FL",
+      "before": 143,
+      "after": 168,
+      "change": 24.8,
+      "changePct": 17.3
+    },
+    {
+      "place": "Louisville, KY",
+      "before": 142,
+      "after": 164,
+      "change": 21.7,
+      "changePct": 15.2
+    },
+    {
+      "place": "Sebring, FL",
+      "before": 142,
+      "after": 163,
+      "change": 21.2,
+      "changePct": 15.0
+    }
+  ],
+  "peaks": [
+    {
+      "place": "Park City, UT",
+      "peak": 499,
+      "low": 227
+    },
+    {
+      "place": "Nantucket, MA",
+      "peak": 487,
+      "low": 171
+    },
+    {
+      "place": "Martha's Vineyard, MA",
+      "peak": 473,
+      "low": 199
+    },
+    {
+      "place": "Key West, FL",
+      "peak": 452,
+      "low": 267
+    },
+    {
+      "place": "Jackson, WY",
+      "peak": 441,
+      "low": 215
+    },
+    {
+      "place": "Aspen, CO",
+      "peak": 419,
+      "low": 173
+    },
+    {
+      "place": "Vail, CO",
+      "peak": 417,
+      "low": 205
+    },
+    {
+      "place": "Telluride, CO",
+      "peak": 367,
+      "low": 186
+    },
+    {
+      "place": "Boston, MA",
+      "peak": 365,
+      "low": 213
+    },
+    {
+      "place": "New York City, NY",
+      "peak": 358,
+      "low": 189
+    }
+  ]
+}

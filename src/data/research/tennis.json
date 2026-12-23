@@ -1,0 +1,118 @@
+{
+  "asOf": "2026",
+  "rounds": [
+    "Champion",
+    "Runner-up",
+    "Semi-finalist",
+    "Quarter-finalist",
+    "Second round",
+    "First round"
+  ],
+  "events": [
+    {
+      "event": "M15",
+      "total": 11250,
+      "pay": {
+        "Champion": 2160,
+        "Runner-up": 1272,
+        "Semi-finalist": 753,
+        "Quarter-finalist": 438,
+        "Second round": 258,
+        "First round": 156
+      },
+      "championShare": 19.2,
+      "firstRoundShare": 22.2,
+      "ratio": 13.8
+    },
+    {
+      "event": "M25",
+      "total": 23097,
+      "pay": {
+        "Champion": 4612,
+        "Runner-up": 2701,
+        "Semi-finalist": 1550,
+        "Quarter-finalist": 905,
+        "Second round": 495,
+        "First round": 319
+      },
+      "championShare": 20.0,
+      "firstRoundShare": 22.1,
+      "ratio": 14.5
+    },
+    {
+      "event": "W15",
+      "total": 11462,
+      "pay": {
+        "Champion": 2352,
+        "Runner-up": 1470,
+        "Semi-finalist": 734,
+        "Quarter-finalist": 367,
+        "Second round": 294,
+        "First round": 147
+      },
+      "championShare": 20.5,
+      "firstRoundShare": 20.5,
+      "ratio": 16.0
+    },
+    {
+      "event": "W35",
+      "total": 22121,
+      "pay": {
+        "Champion": 4860,
+        "Runner-up": 2637,
+        "Semi-finalist": 1428,
+        "Quarter-finalist": 830,
+        "Second round": 462,
+        "First round": 297
+      },
+      "championShare": 22.0,
+      "firstRoundShare": 21.5,
+      "ratio": 16.4
+    },
+    {
+      "event": "W50",
+      "total": 28527,
+      "pay": {
+        "Champion": 6260,
+        "Runner-up": 3395,
+        "Semi-finalist": 1842,
+        "Quarter-finalist": 1069,
+        "Second round": 598,
+        "First round": 383
+      },
+      "championShare": 21.9,
+      "firstRoundShare": 21.5,
+      "ratio": 16.3
+    },
+    {
+      "event": "W75",
+      "total": 41958,
+      "pay": {
+        "Champion": 9142,
+        "Runner-up": 4886,
+        "Semi-finalist": 2683,
+        "Quarter-finalist": 1543,
+        "Second round": 935,
+        "First round": 557
+      },
+      "championShare": 21.8,
+      "firstRoundShare": 21.2,
+      "ratio": 16.4
+    },
+    {
+      "event": "W100",
+      "total": 69912,
+      "pay": {
+        "Champion": 15239,
+        "Runner-up": 8147,
+        "Semi-finalist": 4473,
+        "Quarter-finalist": 2573,
+        "Second round": 1559,
+        "First round": 926
+      },
+      "championShare": 21.8,
+      "firstRoundShare": 21.2,
+      "ratio": 16.5
+    }
+  ]
+}
